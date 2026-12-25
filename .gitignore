@@ -1,0 +1,20 @@
+/results/
+/figures/
+/logs/
+checkpoint*.mat
+*.asv
+*.m~
+
+/*_legacy_*/
+
+# Bilingual publication rules
+/results/
+/figures/
+/logs/
+/*_legacy_*/
+checkpoint*.mat
+*.asv
+*.m~
+*.zip
+.env
+.env.*

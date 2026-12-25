@@ -1,0 +1,8 @@
+cff-version: 1.2.0
+message: "Please cite this repository and the relevant experiment. 请引用本仓库及对应实验。"
+title: "PrimeIteration: Iteration of Distinct Prime Factor Concatenation with Unity"
+type: software
+authors:
+  - name: "zero3970"
+version: "0.2.0-alpha"
+repository-code: "https://github.com/A4papersA4/PrimeIteration"
