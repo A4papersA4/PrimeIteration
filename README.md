@@ -77,7 +77,7 @@ Investigate nonperiodic infinite orbits, uniqueness of 135, higher-period cycles
 
 ## Authorship and citation | 作者与引用
 
-Author / 作者: **zero3970**. AI tools including ChatGPT assisted with formalization, programming, analysis and documentation. Cite the release and experiment archive when using these results.
+Author / 作者: **A4papersA4**. AI tools including ChatGPT assisted with formalization, programming, analysis and documentation. Cite the release and experiment archive when using these results.
 
 包括 ChatGPT 在内的 AI 工具参与数学形式化、编程、分析和文档整理。引用时请注明发布版本与实验档案。
 
