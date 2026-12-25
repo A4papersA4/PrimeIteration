@@ -5,7 +5,7 @@ Open MATLAB, change to the project directory, run the self-test and then run the
 打开 MATLAB，进入工程目录，先运行自检，再运行实验。
 
 ```matlab
-cd('C:\Users\Administrator\Desktop\PrimeIteration')
+cd('path/to/PrimeIteration')
 test_project
 run_all
 ```
